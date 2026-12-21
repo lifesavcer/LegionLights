@@ -1,0 +1,14 @@
+# Portable builds, local state and generated screenshots
+*.exe
+*.pdb
+*.dll
+*.zip
+/preferences.txt
+/health.txt
+/language.txt
+/gallery*.png
+/word-test.png
+/test-*/
+.vs/
+bin/
+obj/
