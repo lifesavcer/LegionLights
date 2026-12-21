@@ -1,5 +1,7 @@
 # إضاءة لوحة المفاتيح مع LegionLights
 
+طوّره [د. مسلّم الحمادة](https://github.com/lifesavcer) بمساعدة OpenAI Codex.
+
 **[تنزيل الإصدار 2.4.0 لويندوز 64 بت](https://github.com/lifesavcer/LegionLights/raw/refs/heads/main/downloads/LegionLights-2.4.0-win-x64.zip)** · [English](README.md) · [الإبلاغ عن مشكلة](https://github.com/lifesavcer/LegionLights/issues)
 
 اجعل مناطق الإضاءة الأربع في لوحة **Lenovo Legion 5 16IRX9** تتفاعل مع الموسيقى أو صوتك أو ضغطات المفاتيح. عاين 12 تأثيراً على اللوحة مباشرة، ثم احفظ ما يعجبك. يمكنك التبديل بين العربية والإنكليزية من داخل التطبيق نفسه.

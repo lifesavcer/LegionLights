@@ -1,5 +1,7 @@
 # LegionLights
 
+Developed by [Dr. Msallam Alhamada](https://github.com/lifesavcer) with help from OpenAI Codex.
+
 **[Download 2.4.0 for Windows x64](https://github.com/lifesavcer/LegionLights/raw/refs/heads/main/downloads/LegionLights-2.4.0-win-x64.zip)** · [العربية](README.ar.md) · [Report an issue](https://github.com/lifesavcer/LegionLights/issues)
 
 Make the four RGB zones on a **Lenovo Legion 5 16IRX9** follow your music, voice or typing. Preview 12 effects on the keyboard, then save the one you like. One portable app includes English and Arabic.
